@@ -1,0 +1,15 @@
+# Google AI Studio & Gemini
+# Core services
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,aistudiocdn.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-KEYWORD,alkalimakersuite
+DOMAIN-KEYWORD,alkaligenai
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,deepmind.google
+# Shared Google authentication and resources
+DOMAIN,accounts.google.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
